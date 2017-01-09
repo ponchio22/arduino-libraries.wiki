@@ -1,0 +1,2 @@
+The AnalogInput.h header file is used to control the analogic inputs of the arduino, set the number of the pin you want to use, read the value of the input or perform an action when a change is detected.
+this class is extended from AnalogIO.h header file so you can use it's functions TOO!!
