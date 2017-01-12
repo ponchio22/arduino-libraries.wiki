@@ -4,7 +4,7 @@ Cylinder is connected to a digital output. you must indicate with an argument th
 >The features include set time on, action methods on started and off started, paused, paused statuts, etc.
 
 ##Inheritance Hierarchy
->it's an extencion from  **DigitalOutput.h**
+>Cylinder > [DigitalOutput.h](https://github.com/ponchio22/arduino-libraries/tree/master/DigitalInput)
 
 ##Constructors
 
