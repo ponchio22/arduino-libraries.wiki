@@ -7,7 +7,7 @@ You can use all button.h functions to handle sensor as a button.
 > It includes the same features of Button.h such as antibounce time, handle multiple clicks, on releasae events, etc.
 
 ##Inheritance Hierarchy
-CapButton > [Button.h](https://github.com/ponchio22/arduino-libraries/tree/master/Button)
+CapButton > [Button.h](https://github.com/ponchio22/arduino-libraries/tree/master/Button)  
 CapButton > [CapSense.h](https://github.com/ponchio22/arduino-libraries/tree/master/CapSense)
 
 ##Methods:
