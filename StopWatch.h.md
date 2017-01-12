@@ -1,6 +1,6 @@
 **StopWatch.h** class is used to count time with seconds, minutes, hours and days. No argument is required to create the object. 
 >The features include get how many seconds/munutes/hours/days has passed since the start function was called.  
->NOTE: when seconds get to 60 they return to 0 and add +1 to minutes. same process to minutes/hours and hours/days (counting 24 hours for a day).
+>**NOTE: when seconds get to 60 they return to 0 and add +1 to minutes. same process to minutes/hours and hours/days (counting 24 hours for a day).**
 
 ##Inheritance Hierarchy
 None
