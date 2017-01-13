@@ -1,4 +1,4 @@
-The **CapButton.h** class is an extencion from CapSense.h and Button.h to use a capacitive sensor as a button.
+The **CapButton** class is an extencion from CapSense.h and Button.h to use a capacitive sensor as a button.
 
 This class uses two pins to send a recive capacitive signal.
 
