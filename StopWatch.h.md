@@ -66,6 +66,7 @@ int seconds;
 void setup() {
      Serial.Begin(9600);
      watch1.onStop(handleStop);
+     watch1.start();
 }
 
 void loop() {
