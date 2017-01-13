@@ -2,7 +2,7 @@ The **AnalogInput** class is used to control the analogic inputs of the arduino.
 >The features include onChange handler, getValue and monitor functions.
 
 ##Inheritance Hierarchy
-AnalogInoput > [AnalogIO](https://github.com/ponchio22/arduino-libraries/tree/master/AnalogIO)
+AnalogInoput > [AnalogIO](https://github.com/ponchio22/arduino-libraries)
 
 ##Constructors
 
