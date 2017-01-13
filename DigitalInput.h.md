@@ -2,7 +2,7 @@ The **DigitalInput** class is used to create an object connected to a digital in
 >The features include use same handlers of DigitalIO class.
 
 ##Inheritance Hierarchy
-DigitalInput > [DigitalIO](https://github.com/ponchio22/arduino-libraries/blob/master/DigitalIO.h)
+DigitalInput > [DigitalIO](https://github.com/ponchio22/arduino-libraries)
 
 ##Constructors
 
