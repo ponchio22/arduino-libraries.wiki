@@ -4,7 +4,7 @@ it needs the number of pin that will be used as an argument.
 >The features include onOnstate, onOffState and onToggle handlers also monitor, getCurrentState and getIsOn Methods.
 
 ##Inheritance Hierarchy
-DigitalIO > [IO](https://github.com/ponchio22/arduino-libraries/tree/master/IO)
+DigitalIO > [IO](https://github.com/ponchio22/arduino-libraries)
 
 ##Constructors
 
