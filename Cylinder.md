@@ -1,4 +1,4 @@
-**Cylinder.h** is used to give actions to a cylinder press. also set some parameters such set the time it'll be pressing or read the status of the cylinder.  
+**Cylinder** class is used to give actions to a cylinder press. also set some parameters such set the time it'll be pressing or read the status of the cylinder.  
 Cylinder is connected to a digital output. you must indicate with an argument the number of pin where is connected when creating the object.
 
 >The features include set time on, action methods on started and off started, paused, paused statuts, etc.
